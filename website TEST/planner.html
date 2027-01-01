@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TRIPORA | Plan Your Trip</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>TRIPORA.</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="planner.html" class="active-page">Plan Your Trip</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="planner-introduction">
+
+            <h1>Plan Your Perfect Trip</h1>
+
+            <p>
+                Tell us what you love, and let's create
+                your next adventure!
+            </p>
+
+        </section>
+
+        <section class="planner-section">
+
+            <form id="trip-form">
+
+                <h2>Your Travel Details</h2>
+
+                <label for="destination">Choose your destination:</label>
+
+                <select id="destination" required>
+                    <option value="">Select a destination</option>
+                    <option value="Santorini">Santorini, Greece</option>
+                    <option value="Bali">Bali, Indonesia</option>
+                    <option value="Switzerland">Swiss Alps</option>
+                    <option value="Japan">Hokkaido, Japan</option>
+                    <option value="Turkey">Istanbul, Turkey</option>
+                    <option value="Iceland">Iceland</option>
+                </select>
+
+                <!-- Departure Date -->
+                <label for="departure-date">Departure date:</label>
+
+                <input type="date" id="departure-date" required>
+
+                <!-- Return Date -->
+                <label for="return-date">Return date:</label>
+
+                <input type="date" id="return-date" required>
+
+                <!-- Number of Travelers -->
+                <label for="travelers">Number of travelers:</label>
+
+                <input type="number" id="travelers"
+                min="1" max="20" value="1" required>
+
+                <!-- Activities -->
+                <h3>Choose your favorite activities:</h3>
+
+                <div class="activity-options">
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Beach">
+                        Beach
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Nature">
+                        Nature
+                    </label>
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Skiing">
+                        Skiing
+                    </label>
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Sightseeing">
+                        Sightseeing
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Workshops">
+                        Workshops
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Culture">
+                        Culture
+                    </label>
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Local Food">
+                        Local Food
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Adventure">
+                        Adventure
+                    </label>
+                    <label>
+                        <input type="checkbox" name="activity"
+                        value="Museums">
+                        Museums
+                    </label>
+
+
+                </div>
+
+                <button type="submit" class="generate-button">
+                    Generate My Trip
+                </button>
+
+            </form>
+
+            <div id="trip-result"></div>
+
+            <button type="button" id="clear-button">
+                Clear My Trip
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TRIPORA. All rights reserved.</p>
+    </footer>
+
+    <script src="js/planner.js"></script>
+
+</body>
+</html>
